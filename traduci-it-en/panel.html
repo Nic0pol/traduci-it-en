@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traduci IT-EN</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<main>
+  <div id="setup" class="notice" hidden>
+    <p id="setupText"></p>
+    <button id="prepare" type="button">Prepara la traduzione locale</button>
+  </div>
+
+  <section>
+    <div class="row"><label for="src">Italiano</label><span id="srcCount" class="count"></span></div>
+    <textarea id="src" rows="7" spellcheck="false" placeholder="Seleziona un testo in una pagina e usa il tasto destro, oppure incollalo qui."></textarea>
+    <div class="row">
+      <span class="limit"><label for="limit">Limite parole</label><input id="limit" type="number" min="1" max="9999"></span>
+      <button id="go" type="button">Traduci</button>
+    </div>
+  </section>
+
+  <section>
+    <div class="row"><label for="out">English</label><span id="outCount" class="count"></span></div>
+    <textarea id="out" rows="10" lang="en-GB"></textarea>
+    <div class="row">
+      <span id="status" role="status"></span>
+      <button id="copy" type="button" class="secondary">Copia</button>
+    </div>
+  </section>
+
+  <label class="check"><input id="autocopy" type="checkbox"> Copia da solo la traduzione</label>
+</main>
+<script src="panel.js"></script>
+</body>
+</html>
